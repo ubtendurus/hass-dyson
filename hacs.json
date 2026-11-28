@@ -1,7 +1,6 @@
 {
   "name": "Dyson",
   "hacs": "0.24.0",
-  "zip_release": true,
-  "filename": "hass_dyson.zip",
+  "zip_release": false,
   "homeassistant": "2026.10.0"
 }
